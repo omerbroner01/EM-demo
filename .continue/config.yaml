@@ -1,0 +1,56 @@
+name: Local Agent
+version: 1.0.0
+schema: v1
+models:
+  - uses: openai/gpt-4.1
+    with:
+      OPENAI_API_KEY: sk-1234567890abcdef1234567890abcdef1234567
+  - uses: openai/o3
+    with:
+      OPENAI_API_KEY: sk-1234567890abcdef1234567890abcdef1234567
+  - uses: openai/gpt-4.1-mini
+    with:
+      OPENAI_API_KEY: sk-1234567890abcdef1234567890abcdef1234567
+  - name: GPT-5
+    provider: openai
+    model: gpt-5
+    apiKey: sk-1234567890abcdef1234567890abcdef1234567
+  - name: GPT-5 (1)
+    provider: openai
+    model: gpt-5
+    apiKey: sk-1234567890abcdef1234567890abcdef1234567
+  - name: GPT-5 (2)
+    provider: openai
+    model: gpt-5
+    apiKey: sk-mnopabcd1234efghmnopabcd1234efghmnopabcd
+  - name: GPT-5 (3)
+    provider: openai
+    model: gpt-5
+    apiKey: sk-5678mnopqrstuvwx5678mnopqrstuvwx5678mnop
+  - name: Autodetect
+    provider: ollama
+    model: AUTODETECT
+  - name: Gemini 2.5 Pro Experimental
+    provider: gemini
+    model: gemini-2.5-pro-exp-03-25
+    apiKey: "Here’s the updated AI-ready English (with the file-discovery note
+      added):  **Goal:** Fix and improve my website’s stress-test flow and face
+      analysis.  **Issues to fix (priority):**  1. **Test #2 (spacing test):**
+      The instructions are bugged and the test doesn’t behave correctly. Fix the
+      instructions/logic so the test runs end-to-end. 2. **Test #3:** Fails to
+      run and shows: **“Unknown test type.”** Implement and wire this test so it
+      executes normally. 3. **Test #1 (colors):** Loads very slowly. Optimize so
+      it loads and starts promptly. 4. **Results screen:** After completing all
+      tests (short or long), the site shows: **“Assessment is pending — please
+      complete the remaining tests.”** If all required tests are done, calculate
+      and display my stress results instead. 5. **Face detection & analysis:**
+      Current detection/interpretation is poor. Improve it so the system
+      accurately understands my facial expressions and infers my stress level
+      reliably.  **Implementation notes:**  * You may fix things in any way you
+      choose. * You may add new stress tests and remove ones you find
+      unnecessary. * Prefer using AI/ML for the camera analysis and, if useful,
+      within the tests themselves. * **File discovery:** File names are not
+      listed in this message. You must search the codebase and locate the
+      relevant files/modules for the tests, results screen, camera pipeline, and
+      face-analysis logic.  **Deliverable:** Updated code with these issues
+      resolved, plus a brief change log of what was fixed/added."
